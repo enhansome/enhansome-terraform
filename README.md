@@ -1,11 +1,11 @@
 # Awesome Terraform with stars
 
-[![Link Checker](https://github.com/shuaibiyy/awesome-tf/actions/workflows/link-checker.yml/badge.svg)](https://github.com/shuaibiyy/awesome-tf/actions/workflows/link-checker.yml) ⭐ 6,699 | 🐛 54 | 📅 2026-12-25
-[![Misspell Check](https://github.com/shuaibiyy/awesome-tf/actions/workflows/misspell.yml/badge.svg)](https://github.com/shuaibiyy/awesome-tf/actions/workflows/misspell.yml) ⭐ 6,699 | 🐛 54 | 📅 2026-12-25
+[![Link Checker](https://github.com/shuaibiyy/awesome-tf/actions/workflows/link-checker.yml/badge.svg)](https://github.com/shuaibiyy/awesome-tf/actions/workflows/link-checker.yml) ⭐ 6,699 | 🐛 56 | 📅 2026-12-25
+[![Misspell Check](https://github.com/shuaibiyy/awesome-tf/actions/workflows/misspell.yml/badge.svg)](https://github.com/shuaibiyy/awesome-tf/actions/workflows/misspell.yml) ⭐ 6,699 | 🐛 56 | 📅 2026-12-25
 
 > A curated list of resources on [HashiCorp's Terraform](https://www.terraform.io/).
 > [<img src="https://raw.githubusercontent.com/shuaibiyy/awesome-terraform/master/terraform.svg" align="right" width="100">](https://terraform.io)
-> Your [contributions](https://github.com/shuaibiyy/awesome-tf/blob/master/contributing.md) ⭐ 6,699 | 🐛 54 | 📅 2026-12-25 are welcome!
+> Your [contributions](https://github.com/shuaibiyy/awesome-tf/blob/master/contributing.md) ⭐ 6,699 | 🐛 56 | 📅 2026-12-25 are welcome!
 
 Terraform enables you to safely and predictably create, change, and improve production infrastructure. It is an open source tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
 
@@ -61,8 +61,8 @@ Terraform enables you to safely and predictably create, change, and improve prod
 
 ## Community
 
-* [Terraform Bug Tracker](https://github.com/hashicorp/terraform/issues) ⭐ 50,728 | 🐛 1,976 | 🌐 Go | 📅 2026-12-30
-* [Terraform and OpenTofu Skill for AI Agents](https://github.com/antonbabenko/terraform-skill) ⭐ 2,552 | 🐛 2 | 📅 2026-11-19 - Agent skill with Terraform and OpenTofu best practices for testing, module design, CI/CD workflows and production patterns. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Kiro and other Agent Skills-compatible tools.
+* [Terraform Bug Tracker](https://github.com/hashicorp/terraform/issues) ⭐ 50,751 | 🐛 1,988 | 🌐 Go | 📅 2026-12-30
+* [Terraform and OpenTofu Skill for AI Agents](https://github.com/antonbabenko/terraform-skill) ⭐ 2,553 | 🐛 2 | 📅 2026-11-19 - Agent skill with Terraform and OpenTofu best practices for testing, module design, CI/CD workflows and production patterns. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Kiro and other Agent Skills-compatible tools.
 * [Terragrunt Reference Architecture](https://github.com/antonbabenko/terragrunt-reference-architecture) ⭐ 377 | 🐛 1 | 🌐 HCL | 📅 2022-02-09 :skull:
 * [Complete Terraform documentation as PDF files (Updated nightly)](https://github.com/antonbabenko/terraform-docs-as-pdf) ⭐ 209 | 🐛 6 | 🌐 Shell | 📅 2026-10-24 :skull:
 * [awesome-terraform-compliance](https://github.com/antonbabenko/awesome-terraform-compliance) ⭐ 151 | 🐛 7 | 📅 2026-12-27 - Curated list of tools, frameworks, and resources for Terraform compliance and security.
@@ -87,7 +87,7 @@ Terraform enables you to safely and predictably create, change, and improve prod
 * [IaC starting with Terraform (Korean)](https://product.kyobobook.co.kr/detail/S000202478097)
 * [Infrastructure as Code](https://www.oreilly.com/library/view/infrastructure-as-code/9781491924334/)
 * [Patterns and Practices for Infrastructure as Code: With examples in Python and Terraform](https://www.manning.com/books/infrastructure-as-code-patterns-and-practices)
-* [Terraform Best Practices](https://www.terraform-best-practices.com/) - [open-source ebook](https://github.com/antonbabenko/terraform-best-practices) ⭐ 2,580 | 🐛 15 | 🌐 HCL | 📅 2026-03-20
+* [Terraform Best Practices](https://www.terraform-best-practices.com/) - [open-source ebook](https://github.com/antonbabenko/terraform-best-practices) ⭐ 2,581 | 🐛 15 | 🌐 HCL | 📅 2026-03-20
 * [Terraform Cookbook](https://www.amazon.com/Terraform-Cookbook-Efficiently-Infrastructure-platforms/dp/1800207557)
 * [Terraform for Ops e-book](https://www.terraformforops.com)
 * [Terraform in Action](https://www.manning.com/books/terraform-in-action)
@@ -189,10 +189,10 @@ Mobile, desktop, and PWA apps for learning and working with Terraform on the go.
 
 For more Community Modules not listed here please see the [Terraform Module Registry](https://registry.terraform.io/).
 
-* [terraform-aws-eks](https://github.com/terraform-aws-modules/terraform-aws-eks) ⭐ 5,028 | 🐛 10 | 🌐 HCL | 📅 2026-12-22 - Creates Elastic Kubernetes Service on AWS (very popular module).
+* [terraform-aws-eks](https://github.com/terraform-aws-modules/terraform-aws-eks) ⭐ 5,029 | 🐛 10 | 🌐 HCL | 📅 2026-12-22 - Creates Elastic Kubernetes Service on AWS (very popular module).
 * [terraform-aws-vpc](https://github.com/terraform-aws-modules/terraform-aws-vpc) ⭐ 3,293 | 🐛 18 | 🌐 HCL | 📅 2026-11-25 - Creates VPC resources on AWS (verified and very popular module).
 * [segmentio/stack](https://github.com/segmentio/stack) ⚠️ Archived - Configures production infrastructure with AWS, Docker, and ECS. :skull:
-* [typhoon](https://github.com/poseidon/typhoon) ⭐ 2,055 | 🐛 10 | 🌐 HCL | 📅 2026-12-29 - Minimal and free Kubernetes distribution with Terraform.
+* [typhoon](https://github.com/poseidon/typhoon) ⭐ 2,055 | 🐛 9 | 🌐 HCL | 📅 2026-12-29 - Minimal and free Kubernetes distribution with Terraform.
 * [terraform-aws-secure-baseline](https://github.com/nozaq/terraform-aws-secure-baseline) ⭐ 1,201 | 🐛 29 | 🌐 HCL | 📅 2026-09-13 - Set up your AWS account with the secure baseline configuration based on CIS Amazon Web Services Foundations.
 * [terraform-aws-lambda](https://github.com/terraform-aws-modules/terraform-aws-lambda) ⭐ 1,044 | 🐛 3 | 🌐 HCL | 📅 2026-12-07 - Terraform module, which builds dependencies and packages, and also creates AWS Lambda resources in countless combinations.
 * [terraform-google-project-factory](https://github.com/terraform-google-modules/terraform-google-project-factory) ⭐ 970 | 🐛 10 | 🌐 HCL | 📅 2027-01-01 - Opinionated Google Cloud Platform project creation and configuration with Shared VPC, IAM, APIs, etc.
@@ -235,7 +235,7 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [terraform-aws-lambda-auto-package](https://github.com/nozaq/terraform-aws-lambda-auto-package) ⭐ 27 | 🐛 3 | 🌐 HCL | 📅 2026-04-02 - A terraform module to define a lambda function which source files are automatically built and packaged for lambda deployment.
 * [rancher-terraform-digitalocean](https://github.com/lunagt/rancher-terraform-digitalocean) ⭐ 24 | 🐛 0 | 🌐 HCL | 📅 2017-03-13 - Rancher server on digitalocean.
 * [terraform-aws-customer-gateway](https://github.com/terraform-aws-modules/terraform-aws-customer-gateway) ⭐ 19 | 🐛 0 | 🌐 HCL | 📅 2026-08-26 - Creates Customer Gateway on AWS.
-* [azure-integration-platform](https://github.com/rozekszymon/azure-integration-platform) ⭐ 9 | 🐛 4 | 🌐 HCL | 📅 2026-12-28 - Layered azurerm modules for Azure integration platforms (Service Bus, Function Apps, Key Vault, API Management, Logic Apps), with mocked `terraform test` examples and OIDC pipelines for GitHub Actions and Azure DevOps.
+* [azure-integration-platform](https://github.com/rozekszymon/azure-integration-platform) ⭐ 9 | 🐛 5 | 🌐 HCL | 📅 2027-01-02 - Layered azurerm modules for Azure integration platforms (Service Bus, Function Apps, Key Vault, API Management, Logic Apps), with mocked `terraform test` examples and OIDC pipelines for GitHub Actions and Azure DevOps.
 * [terraform-azurerm-sqlserver](https://github.com/metadevpro/terraform-azurerm-sqlserver-seed) ⭐ 9 | 🐛 2 | 🌐 HCL | 📅 2023-09-12 - Create SQl Server Database on Azure.
 * [terraform-aws-jenkins-ha-agents](https://github.com/neiman-marcus/terraform-aws-jenkins-ha-agents) ⭐ 8 | 🐛 2 | 🌐 HCL | 📅 2024-03-06 - EC2 Based Jenkins deployment with HA (spot) agents. Runs on EFS for immutability. Fully customizable, with sensible defaults.
 * [terraform-azurerm-iis](https://github.com/ghostinthewires/terraform-azurerm-iis-install) ⭐ 6 | 🐛 1 | 🌐 HCL | 📅 2019-01-08 - Install IIS Server on Azure VM instance.
@@ -256,13 +256,13 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 ## Self-Hosted Registries
 
 * [citizen](https://github.com/outsideris/citizen) ⭐ 651 | 🐛 44 | 🌐 JavaScript | 📅 2026-12-31 - Private Terraform Module/Provider Registry
-* [terralist](https://github.com/terralist/terralist) ⭐ 533 | 🐛 26 | 🌐 Go | 📅 2027-01-01 - Terraform Private Registry for modules and providers manageable from a REST API.
+* [terralist](https://github.com/terralist/terralist) ⭐ 533 | 🐛 26 | 🌐 Go | 📅 2027-01-02 - Terraform Private Registry for modules and providers manageable from a REST API.
 * [Terrareg](https://github.com/matthewjohn/terrareg) ⚠️ Archived - Terraform module registry.
 * [boring-registry](https://github.com/boring-registry/boring-registry) ⭐ 310 | 🐛 20 | 🌐 Go | 📅 2027-01-01 - Private Terraform Module/Provider Registry with API key authentication and blob storage support
 * [tapir](https://github.com/PacoVK/tapir) ⭐ 239 | 🐛 33 | 🌐 Java | 📅 2026-12-27 - Private Terraform Registry.
 * [anthology](https://github.com/erikvanbrakel/anthology) ⭐ 140 | 🐛 3 | 🌐 Go | 📅 2021-12-03 - Private Terraform registry implementation as an alternative to the official registry.
 * [nrkno/terraform-registry](https://github.com/nrkno/terraform-registry) ⭐ 119 | 🐛 20 | 🌐 Go | 📅 2026-12-22 - A private Terraform registry with modular store backends.
-* [philips-labs/terraform-registry](https://github.com/philips-labs/terraform-registry) ⭐ 106 | 🐛 11 | 🌐 Go | 📅 2027-01-01 - Terraform registry to serve arbitrary Terraform provider releases hosted on Github
+* [philips-labs/terraform-registry](https://github.com/philips-labs/terraform-registry) ⭐ 106 | 🐛 14 | 🌐 Go | 📅 2027-01-02 - Terraform registry to serve arbitrary Terraform provider releases hosted on Github
 * [terustry](https://github.com/veepee-oss/terustry) ⭐ 72 | 🐛 0 | 🌐 Rust | 📅 2024-08-13 - Open Source terraform provider registry acting as a proxy for gitlab or github releases.
 * [terraform-simple-registry](https://github.com/apparentlymart/terraform-simple-registry) ⭐ 68 | 🐛 1 | 🌐 Go | 📅 2022-04-14 - Simple implementation of the Terraform registry protocols.
 * [petra](https://github.com/devoteamgcloud/petra) ⭐ 45 | 🐛 10 | 🌐 Go | 📅 2024-06-06 - Private Terraform Registry Manager
@@ -279,35 +279,35 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 
 ### Hashicorp supported providers
 
-* [terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) ⭐ 11,191 | 🐛 4,580 | 🌐 Go | 📅 2026-12-31 - Provider for Amazon Web Services.
-* [terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm) ⭐ 4,986 | 🐛 3,147 | 🌐 Go | 📅 2027-01-01 - Provider for Azure.
+* [terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) ⭐ 11,192 | 🐛 4,580 | 🌐 Go | 📅 2026-12-31 - Provider for Amazon Web Services.
+* [terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm) ⭐ 4,986 | 🐛 3,148 | 🌐 Go | 📅 2027-01-01 - Provider for Azure.
 * [terraform-provider-google](https://github.com/hashicorp/terraform-provider-google) ⭐ 2,686 | 🐛 2,337 | 🌐 Go | 📅 2026-12-17 - Provider for Google Cloud Platform.
-* [terraform-provider-kubernetes](https://github.com/hashicorp/terraform-provider-kubernetes) ⭐ 1,722 | 🐛 229 | 🌐 Go | 📅 2026-12-30 - Provider for Kubernetes.
-* [terraform-provider-helm](https://github.com/hashicorp/terraform-provider-helm) ⭐ 1,078 | 🐛 164 | 🌐 Go | 📅 2026-12-18 - Provider for Helm.
+* [terraform-provider-kubernetes](https://github.com/hashicorp/terraform-provider-kubernetes) ⭐ 1,722 | 🐛 230 | 🌐 Go | 📅 2027-01-02 - Provider for Kubernetes.
+* [terraform-provider-helm](https://github.com/hashicorp/terraform-provider-helm) ⭐ 1,078 | 🐛 163 | 🌐 Go | 📅 2026-12-18 - Provider for Helm.
 * [terraform-provider-vsphere](https://github.com/vmware/terraform-provider-vsphere) ⭐ 677 | 🐛 121 | 🌐 Go | 📅 2026-12-28 - Provider for VMware vSphere.
 * [terraform-provider-docker](https://github.com/hashicorp/terraform-provider-docker) ⚠️ Archived - Provider for Docker. :skull:
 
 ### Vendor supported providers
 
-* [terraform-provider-github](https://github.com/integrations/terraform-provider-github) ⭐ 1,207 | 🐛 329 | 🌐 Go | 📅 2026-12-31 - Provider for GitHub.
+* [terraform-provider-github](https://github.com/integrations/terraform-provider-github) ⭐ 1,208 | 🐛 329 | 🌐 Go | 📅 2026-12-31 - Provider for GitHub.
 * [terraform-provider-dominos](https://github.com/nat-henderson/terraform-provider-dominos) ⭐ 1,184 | 🐛 17 | 🌐 Go | 📅 2024-05-28 - Provider for Dominos Pizza.
 * [terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) ⭐ 970 | 🐛 333 | 🌐 Go | 📅 2026-12-24 - Provider to manage the settings of your [Keycloak](https://www.keycloak.org/) identity provider server.
 * [terraform-provider-hcloud](https://github.com/hetznercloud/terraform-provider-hcloud) ⭐ 754 | 🐛 69 | 🌐 Go | 📅 2026-12-21 - Provider for Hetzner Cloud.
 * [terraform-provider-snowflake](https://github.com/snowflakedb/terraform-provider-snowflake) ⭐ 704 | 🐛 179 | 🌐 Go | 📅 2026-12-30 - Provider for Snowflake data warehouse.
-* [terraform-provider-alicloud](https://github.com/aliyun/terraform-provider-alicloud) ⭐ 670 | 🐛 493 | 🌐 Go | 📅 2027-01-01 - Provider for Alibaba Cloud.
+* [terraform-provider-alicloud](https://github.com/aliyun/terraform-provider-alicloud) ⭐ 670 | 🐛 493 | 🌐 Go | 📅 2027-01-02 - Provider for Alibaba Cloud.
 * [terraform-provider-digitalocean](https://github.com/digitalocean/terraform-provider-digitalocean) ⭐ 570 | 🐛 227 | 🌐 Go | 📅 2026-12-31 - Provider for DigitalOcean.
-* [terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack) ⭐ 481 | 🐛 152 | 🌐 Go | 📅 2026-12-31 - Plugin for OpenStack.
+* [terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack) ⭐ 481 | 🐛 155 | 🌐 Go | 📅 2026-12-31 - Plugin for OpenStack.
 * [terraform-provider-datadog](https://github.com/DataDog/terraform-provider-datadog) ⭐ 468 | 🐛 513 | 🌐 Go | 📅 2026-12-31 - Provider for Datadog.
 * [terraform-provider-gitlab](https://github.com/gitlabhq/terraform-provider-gitlab) ⭐ 439 | 🐛 111 | 📅 2026-12-18 - Provider for GitLab.
 * [terraform-provider-azuredevops](https://github.com/microsoft/terraform-provider-azuredevops) ⭐ 431 | 🐛 225 | 🌐 Go | 📅 2027-01-01 - Provider for Azure DevOps (VSTS).
-* [terraform-provider-ibm](https://github.com/IBM-Cloud/terraform-provider-ibm) ⭐ 360 | 🐛 841 | 🌐 Go | 📅 2026-12-28 - Provider for IBM Cloud.
+* [terraform-provider-ibm](https://github.com/IBM-Cloud/terraform-provider-ibm) ⭐ 359 | 🐛 841 | 🌐 Go | 📅 2026-12-28 - Provider for IBM Cloud.
 * [terraform-provider-rancher2](https://github.com/rancher/terraform-provider-rancher2) ⭐ 298 | 🐛 118 | 🌐 JavaScript | 📅 2026-12-19 - Provider for Rancher v2.
 * [terraform-provider-iterative](https://github.com/iterative/terraform-provider-iterative) ⭐ 297 | 🐛 68 | 🌐 Go | 📅 2024-12-11 - Terraform plugin built with machine learning in mind.
 * [terraform-provider-artifactory](https://github.com/jfrog/terraform-provider-artifactory) ⭐ 293 | 🐛 114 | 🌐 Go | 📅 2026-11-12 - Provider for [JFrog Artifactory](https://jfrog.com/artifactory/).
 * [terraform-provider-azapi](https://github.com/Azure/terraform-provider-azapi) ⭐ 247 | 🐛 83 | 🌐 Go | 📅 2026-12-30 - Provider for Azure Resource Manager Rest API
 * [terraform-provider-stripe](https://github.com/franckverrot/terraform-provider-stripe) ⭐ 245 | 🐛 19 | 🌐 Go | 📅 2023-08-14 - Provider for Stripe.
-* [terraform-provider-linode](https://github.com/linode/terraform-provider-linode) ⭐ 219 | 🐛 55 | 🌐 Go | 📅 2027-01-01 - Provider for Linode.
-* [terraform-provider-elasticstack](https://github.com/elastic/terraform-provider-elasticstack) ⭐ 211 | 🐛 92 | 🌐 Go | 📅 2027-01-01 - Provider for Elasticsearch and Kibana.
+* [terraform-provider-linode](https://github.com/linode/terraform-provider-linode) ⭐ 220 | 🐛 55 | 🌐 Go | 📅 2027-01-01 - Provider for Linode.
+* [terraform-provider-elasticstack](https://github.com/elastic/terraform-provider-elasticstack) ⭐ 211 | 🐛 95 | 🌐 Go | 📅 2027-01-02 - Provider for Elasticsearch and Kibana.
 * [terraform-provider-spinnaker](https://github.com/armory-io/terraform-provider-spinnaker) ⭐ 141 | 🐛 15 | 🌐 Go | 📅 2024-03-14 - Provider for [Spinnaker](https://spinnaker.io/).
 * [terraform-provider-k8s](https://github.com/banzaicloud/terraform-provider-k8s) ⭐ 133 | 🐛 23 | 🌐 Go | 📅 2022-09-08 - Simple Kubernetes Provider, works with any manifest.
 * [terraform-provider-uptimerobot](https://github.com/louy/terraform-provider-uptimerobot) ⚠️ Archived - Provider to manage uptimerobot resources. :skull:
@@ -315,7 +315,7 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [terraform-provider-panos](https://github.com/PaloAltoNetworks/terraform-provider-panos) ⭐ 117 | 🐛 162 | 🌐 Go | 📅 2026-11-06 - Provider for [Palo Alto Networks next-generation firewalls](https://www.paloaltonetworks.com/network-security).
 * [terraform-provider-heroku](https://github.com/heroku/terraform-provider-heroku) ⭐ 101 | 🐛 31 | 🌐 Go | 📅 2026-11-22 - Provider for Heroku.
 * [terraform-provider-healthchecksio](https://github.com/kristofferahl/terraform-provider-healthchecksio) ⭐ 77 | 🐛 4 | 🌐 Go | 📅 2026-03-19 - Provider to manage healthchecks.io resources.
-* [terraform-provider-ucloud](https://github.com/ucloud/terraform-provider-ucloud) ⭐ 75 | 🐛 19 | 🌐 Go | 📅 2027-01-01 - Provider to manage UCloud resources.
+* [terraform-provider-ucloud](https://github.com/ucloud/terraform-provider-ucloud) ⭐ 75 | 🐛 23 | 🌐 Go | 📅 2027-01-02 - Provider to manage UCloud resources.
 * [terraform-provider-atlas](https://github.com/ariga/terraform-provider-atlas) ⭐ 66 | 🐛 13 | 🌐 Go | 📅 2026-12-15 - Provider for [Atlas](https://atlasgo.io/).
 * [terraform-provider-spotinst](https://github.com/spotinst/terraform-provider-spotinst) ⭐ 65 | 🐛 38 | 🌐 Go | 📅 2026-12-22 - Provider for spotinst.
 * [terraform-provider-coder](https://github.com/coder/terraform-provider-coder) ⭐ 64 | 🐛 51 | 🌐 Go | 📅 2027-01-01 - Provider for [Coder](https://coder.com)
@@ -327,7 +327,7 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [terraform-provider-vaulted](https://github.com/sumup-oss/terraform-provider-vaulted) ⭐ 40 | 🐛 11 | 🌐 Go | 📅 2026-02-05 - Encrypted HashiCorp Vault secrets via Terraform that can be stored in SCM such as Git.
 * [terraform-provider-env0](https://github.com/env0/terraform-provider-env0) ⭐ 38 | 🐛 16 | 🌐 Go | 📅 2026-12-31 - Provider for [env0](https://www.env0.com/)
 * [terraform-provider-planetscale](https://github.com/planetscale/terraform-provider-planetscale) ⭐ 34 | 🐛 10 | 🌐 Go | 📅 2026-12-28 -  Terraform provider for [PlanetScale](https://planetscale.com) (Vitess & Postgres).
-* [terraform-provider-trstctl](https://github.com/ctlplne/trstctl/tree/main/clients/terraform) ⭐ 29 | 🐛 1 | 🌐 Go | 📅 2027-01-01 - Manage certificate profiles and application secrets in [trstctl](https://github.com/ctlplne/trstctl/blob/main/docs/terraform-provider.md) ⭐ 29 | 🐛 1 | 🌐 Go | 📅 2027-01-01.
+* [terraform-provider-trstctl](https://github.com/ctlplne/trstctl/tree/main/clients/terraform) ⭐ 29 | 🐛 1 | 🌐 Go | 📅 2027-01-02 - Manage certificate profiles and application secrets in [trstctl](https://github.com/ctlplne/trstctl/blob/main/docs/terraform-provider.md) ⭐ 29 | 🐛 1 | 🌐 Go | 📅 2027-01-02.
 * [terraform-provider-sigsci](https://github.com/signalsciences/terraform-provider-sigsci) ⭐ 26 | 🐛 16 | 🌐 Go | 📅 2026-06-24 - Provider for Signal Sciences.
 * [terraform-provider-scp](https://github.com/splunk/terraform-provider-scp) ⭐ 24 | 🐛 20 | 🌐 Go | 📅 2026-12-02 - Provider for Splunk Cloud Platform.
 * [terraform-provider-scalr](https://github.com/Scalr/terraform-provider-scalr) ⭐ 20 | 🐛 6 | 🌐 Go | 📅 2026-12-30 - Provider for [Scalr](https://www.scalr.com/)
@@ -356,15 +356,15 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [terraform-provider-docker](https://github.com/kreuzwerker/terraform-provider-docker) ⭐ 835 | 🐛 44 | 🌐 Go | 📅 2026-12-27 - Terraform Docker provider.
 * [terraform-provider-minio](https://github.com/aminueza/terraform-provider-minio) ⭐ 347 | 🐛 0 | 🌐 Go | 📅 2026-12-29 - Terraform provider for managing MinIO S3 buckets and IAM Users.
 * [terraform-provider-terracurl](https://github.com/devops-rob/terraform-provider-terracurl) ⭐ 166 | 🐛 13 | 🌐 Go | 📅 2026-11-02 - Provider to make managed and unmanaged API calls to your target endpoint.
-* [terraform-provider-s3-orchestrator](https://github.com/afreidah/s3-orchestrator/tree/main/terraform/terraform-provider-s3-orchestrator) ⭐ 99 | 🐛 57 | 🌐 Go | 📅 2027-01-01 - Terraform provider for s3-orchestrator, managing virtual buckets and their compression and encryption, users, credentials and grants on a deployment that orchestrates data across S3-compatible providers.
-* [terraform-provider-coolify](https://github.com/coolify-terraform/terraform-provider-coolify) ⭐ 42 | 🐛 3 | 🌐 Go | 📅 2026-12-31 - Terraform provider for Coolify.
+* [terraform-provider-s3-orchestrator](https://github.com/afreidah/s3-orchestrator/tree/main/terraform/terraform-provider-s3-orchestrator) ⭐ 99 | 🐛 54 | 🌐 Go | 📅 2027-01-02 - Terraform provider for s3-orchestrator, managing virtual buckets and their compression and encryption, users, credentials and grants on a deployment that orchestrates data across S3-compatible providers.
+* [terraform-provider-coolify](https://github.com/coolify-terraform/terraform-provider-coolify) ⭐ 42 | 🐛 5 | 🌐 Go | 📅 2027-01-02 - Terraform provider for Coolify.
 * [terraform-provider-value](https://github.com/pseudo-dynamic/terraform-provider-value) ⭐ 16 | 🐛 0 | 🌐 Go | 📅 2022-09-24 - Value Provider for Terraform.
 * [terraform-provider-multipass](https://github.com/todoroff/terraform-provider-multipass) ⭐ 11 | 🐛 0 | 🌐 Go | 📅 2026-12-21 - Terraform provider for Multipass.
 * [terraform-provider-uname](https://github.com/julienlevasseur/terraform-provider-uname) ⭐ 11 | 🐛 0 | 🌐 Go | 📅 2026-08-25 - Uname Provider for Terraform.
 * [terraform-provider-openrouter](https://github.com/cloudopsworks/terraform-provider-openrouter) ⭐ 7 | 🐛 5 | 🌐 Go | 📅 2027-01-01 - Manage OpenRouter as code: workspaces, guardrails, spend-limited API keys, and org members. Terraform + OpenTofu.
 * [terraform-provider-plancost](https://github.com/plancost/terraform-provider-plancost) ⭐ 5 | 🐛 6 | 🌐 Go | 📅 2026-03-11 - Terraform provider for Azure cost estimation and cost guardrails.
 * [terraform-provider-seerr](https://github.com/Josh-Archer/terraform-provider-seerr) ⭐ 5 | 🐛 6 | 🌐 Go | 📅 2026-12-31 - Terraform provider for Seerr (Overseerr/Jellyseerr).
-* [terraform-provider-netcup](https://github.com/hornc-greedy/terraform-provider-netcup) ⭐ 4 | 🐛 0 | 🌐 Go | 📅 2026-12-30 - Terraform provider for netcup: DNS on CCP and CloudDNS, and existing servers via the SCP REST API.
+* [terraform-provider-netcup](https://github.com/hornc-greedy/terraform-provider-netcup) ⭐ 4 | 🐛 0 | 🌐 Go | 📅 2027-01-02 - Terraform provider for netcup: DNS on CCP and CloudDNS, and existing servers via the SCP REST API.
 * [terraform-provider-appstore](https://github.com/elevenode/terraform-provider-appstore) ⭐ 2 | 🐛 0 | 🌐 Go | 📅 2026-12-26 - Terraform provider for Apple App Store Connect.
 * [terraform-provider-swarm](https://github.com/sntns/terraform-provider-swarm) ⭐ 2 | 🐛 2 | 🌐 Go | 📅 2026-12-29 - Inits or adopts a Docker Swarm cluster and keeps its nodes' roles, labels and availability. Terraform + OpenTofu.
 * [terraform-provider-expo](https://github.com/elevenode/terraform-provider-expo) ⭐ 1 | 🐛 2 | 🌐 Go | 📅 2026-12-26 - Terraform provider for Expo Application Services (EAS).
@@ -374,24 +374,24 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 
 ## Testing
 
-* [terratest](https://github.com/gruntwork-io/terratest) ⭐ 8,000 | 🐛 13 | 🌐 Go | 📅 2026-12-31 - Terratest is a Go library that makes it easier to write automated tests for your infrastructure code.
-* [terraform-compliance](https://github.com/terraform-compliance/cli) ⭐ 1,467 | 🐛 94 | 🌐 Python | 📅 2026-11-12 - BDD Testing for Terraform Files.
+* [terratest](https://github.com/gruntwork-io/terratest) ⭐ 8,000 | 🐛 15 | 🌐 Go | 📅 2026-12-31 - Terratest is a Go library that makes it easier to write automated tests for your infrastructure code.
+* [terraform-compliance](https://github.com/terraform-compliance/cli) ⭐ 1,468 | 🐛 94 | 🌐 Python | 📅 2026-11-12 - BDD Testing for Terraform Files.
 * [kitchen-terraform](https://github.com/newcontext-oss/kitchen-terraform) ⚠️ Archived - Provides a set of Test Kitchen plugins which enable a system to use Test Kitchen to converge a Terraform configuration and verify the resulting Terraform state with InSpec controls. :skull:
-* [cloudemu](https://github.com/stackshy/cloudemu) ⭐ 439 | 🐛 648 | 🌐 Go | 📅 2027-01-01 - Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs; point the Terraform providers at it to plan and apply without a cloud account.
+* [cloudemu](https://github.com/stackshy/cloudemu) ⭐ 441 | 🐛 1,038 | 🌐 Go | 📅 2027-01-02 - Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs; point the Terraform providers at it to plan and apply without a cloud account.
 * [terraform\_validate](https://github.com/elmundio87/terraform_validate) ⚠️ Archived - Assists in the enforcement of user-defined standards in Terraform. :skull:
 * [clarity](https://github.com/xchapter7x/clarity) ⭐ 139 | 🐛 3 | 🌐 Go | 📅 2021-07-08 - A declarative test framework for Terraform for unit testing. :skull:
 * [rspec-terraform](https://github.com/bsnape/rspec-terraform) ⭐ 90 | 🐛 2 | 🌐 Ruby | 📅 2015-09-10 - RSpec tests for your Terraform modules. :skull:
-* [HomeCloud](https://github.com/solinode/homecloud) ⭐ 18 | 🐛 0 | 🌐 Go | 📅 2026-12-30 - Self-hosted, AWS-compatible cloud in a single binary. Point the `hashicorp/aws` provider at it to apply, test and destroy AWS configurations against local containers and VMs.
+* [HomeCloud](https://github.com/solinode/homecloud) ⭐ 18 | 🐛 0 | 🌐 Go | 📅 2027-01-02 - Self-hosted, AWS-compatible cloud in a single binary. Point the `hashicorp/aws` provider at it to apply, test and destroy AWS configurations against local containers and VMs.
 
 ## Tools
 
-* [terraform-bundle](https://github.com/hashicorp/terraform/tree/main/tools/terraform-bundle) ⭐ 50,728 | 🐛 1,976 | 🌐 Go | 📅 2026-12-30 - Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise. :skull:
+* [terraform-bundle](https://github.com/hashicorp/terraform/tree/main/tools/terraform-bundle) ⭐ 50,751 | 🐛 1,988 | 🌐 Go | 📅 2026-12-30 - Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise. :skull:
 * [Infracost](https://github.com/infracost/infracost) ⭐ 12,666 | 🐛 2 | 🌐 Go | 📅 2026-12-31 - Cloud cost estimates for Terraform in your CLI and pull requests.
-* [terragrunt](https://github.com/gruntwork-io/terragrunt) ⭐ 9,971 | 🐛 230 | 🌐 Go | 📅 2027-01-01 - Terragrunt is a thin wrapper for Terraform that provides extra tools for keeping your Terraform configurations DRY, working with multiple Terraform modules, and managing remote state.
-* [atlantis](https://github.com/runatlantis/atlantis) ⭐ 9,418 | 🐛 979 | 🌐 Go | 📅 2026-12-31 - Unified workflow for collaborating on Terraform through GitHub.
-* [Checkov](https://github.com/bridgecrewio/checkov/) ⭐ 9,265 | 🐛 467 | 🌐 Python | 📅 2026-12-28 - Terraform static analysis tool for terraform>=0.12
+* [terragrunt](https://github.com/gruntwork-io/terragrunt) ⭐ 9,973 | 🐛 230 | 🌐 Go | 📅 2027-01-01 - Terragrunt is a thin wrapper for Terraform that provides extra tools for keeping your Terraform configurations DRY, working with multiple Terraform modules, and managing remote state.
+* [atlantis](https://github.com/runatlantis/atlantis) ⭐ 9,419 | 🐛 977 | 🌐 Go | 📅 2026-12-31 - Unified workflow for collaborating on Terraform through GitHub.
+* [Checkov](https://github.com/bridgecrewio/checkov/) ⭐ 9,265 | 🐛 468 | 🌐 Python | 📅 2026-12-28 - Terraform static analysis tool for terraform>=0.12
 * [tfsec](https://github.com/aquasecurity/tfsec) ⭐ 7,053 | 🐛 20 | 🌐 Go | 📅 2026-03-25 - Terraform static analysis tool that supports terraform <0.12 & >=0.12 & directly integrates with HCL parser for better results.
-* [tflint](https://github.com/terraform-linters/tflint) ⭐ 5,878 | 🐛 32 | 🌐 Go | 📅 2026-12-31 - Terraform linter for detecting errors that can not be detected by `terraform plan`
+* [tflint](https://github.com/terraform-linters/tflint) ⭐ 5,878 | 🐛 37 | 🌐 Go | 📅 2027-01-01 - Terraform linter for detecting errors that can not be detected by `terraform plan`
 * [terrascan](https://github.com/tenable/terrascan) ⚠️ Archived - Collection of security and best practice test for static code analysis of terraform templates :skull:
 * [terraform-cdk](https://github.com/hashicorp/terraform-cdk) ⚠️ Archived - CDK (Cloud Development Kit) for Terraform allows developers to use familiar programming languages to define cloud infrastructure and provision it through HashiCorp Terraform. :skull:
 * [tfenv](https://github.com/tfutils/tfenv) ⭐ 5,001 | 🐛 40 | 🌐 Shell | 📅 2026-07-01 - Terraform version manager inspired by rbenv.
@@ -401,20 +401,20 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [AIaC](https://github.com/gofireflyio/aiac) ⭐ 3,786 | 🐛 3 | 🌐 Go | 📅 2026-03-24 - Artificial Intelligence Infrastructure-as-Code Generator
 * [terramate](https://github.com/terramate-io/terramate) ⭐ 3,655 | 🐛 113 | 🌐 Go | 📅 2026-12-28 - Tool for managing multiple Terraform stacks that comes with support for change detection and code generation
 * [rover](https://github.com/im2nguyen/rover) ⭐ 3,351 | 🐛 45 | 🌐 Go | 📅 2025-07-30 - Interactive Terraform state and configuration explorer.
-* [KICS](https://github.com/Checkmarx/kics) ⭐ 2,771 | 🐛 393 | 🌐 Open Policy Agent | 📅 2026-12-31 - Scans IaC projects for security vulnerabilities, compliance issues, and infrastructure misconfiguration. Currently working with Terraform projects, Kubernetes manifests, Dockerfiles, AWS CloudFormation Templates, and Ansible playbooks.
-* [driftctl](https://github.com/snyk/driftctl) ⭐ 2,662 | 🐛 155 | 🌐 Go | 📅 2026-12-17 - Detect, track, and alert on infrastructure drift :skull:
+* [KICS](https://github.com/Checkmarx/kics) ⭐ 2,771 | 🐛 395 | 🌐 Open Policy Agent | 📅 2026-12-31 - Scans IaC projects for security vulnerabilities, compliance issues, and infrastructure misconfiguration. Currently working with Terraform projects, Kubernetes manifests, Dockerfiles, AWS CloudFormation Templates, and Ansible playbooks.
+* [driftctl](https://github.com/snyk/driftctl) ⭐ 2,663 | 🐛 155 | 🌐 Go | 📅 2026-12-17 - Detect, track, and alert on infrastructure drift :skull:
 * [former2](https://github.com/iann0036/former2) ⭐ 2,417 | 🐛 183 | 🌐 JavaScript | 📅 2026-07-07 - Generate terraform configuration from your existing resources within your AWS account.
 * [terracognita](https://github.com/cycloidio/terracognita) ⭐ 2,395 | 🐛 93 | 🌐 Go | 📅 2025-09-02 - Reads from existing Cloud Providers (reverse Terraform) and generates your infrastructure as code on Terraform configuration.
 * [blast radius](https://github.com/28mm/blast-radius) ⭐ 2,196 | 🐛 47 | 🌐 JavaScript | 📅 2024-08-14 - Interactive visualizations of Terraform dependency graphs. :skull:
 * [inframap](https://github.com/cycloidio/inframap) ⭐ 2,089 | 🐛 50 | 🌐 Go | 📅 2026-04-23 - Read your tfstate or HCL to generate a graph specific for each provider, showing only the resources that are most important/relevant.
 * [terraboard](https://github.com/camptocamp/terraboard) ⭐ 2,011 | 🐛 17 | 🌐 Go | 📅 2026-12-31 - Web dashboard to inspect Terraform States.
-* [Kapitan](https://github.com/kapicorp/kapitan) ⭐ 1,931 | 🐛 200 | 🌐 Python | 📅 2026-12-31 - Generates Terraform/OpenTofu JSON and other infrastructure configuration from inventory-driven templates.
+* [Kapitan](https://github.com/kapicorp/kapitan) ⭐ 1,931 | 🐛 201 | 🌐 Python | 📅 2026-12-31 - Generates Terraform/OpenTofu JSON and other infrastructure configuration from inventory-driven templates.
 * [aztfexport](https://github.com/Azure/aztfexport) ⭐ 1,924 | 🐛 25 | 🌐 Go | 📅 2027-01-01 - A tool to bring existing Azure resources under Terraform's management.
-* [CloudBurn](https://github.com/towardsthecloud/cloudburn) ⭐ 1,799 | 🐛 57 | 🌐 TypeScript | 📅 2026-12-31 - AWS cost policy checks for Terraform and CloudFormation in CI and live AWS accounts.
-* [terravision](https://github.com/patrickchugh/terravision) ⭐ 1,727 | 🐛 22 | 🌐 Python | 📅 2027-01-01 - Generates professional cloud architecture diagrams from Terraform code using official AWS/Azure/GCP icons and design standards. Runs 100% client-side with CI/CD integration.
+* [CloudBurn](https://github.com/towardsthecloud/cloudburn) ⭐ 1,800 | 🐛 58 | 🌐 TypeScript | 📅 2027-01-02 - AWS cost policy checks for Terraform and CloudFormation in CI and live AWS accounts.
+* [terravision](https://github.com/patrickchugh/terravision) ⭐ 1,727 | 🐛 22 | 🌐 Python | 📅 2027-01-02 - Generates professional cloud architecture diagrams from Terraform code using official AWS/Azure/GCP icons and design standards. Runs 100% client-side with CI/CD integration.
 * [terraform-landscape](https://github.com/coinbase/terraform-landscape) ⭐ 1,624 | 🐛 32 | 🌐 Ruby | 📅 2024-03-20 - *(only 0.11 and earlier)* Improve Terraform's plan output to be easier to read and understand.
 * [tenv](https://github.com/tofuutils/tenv) ⭐ 1,486 | 🐛 52 | 🌐 Go | 📅 2026-12-30 - OpenTofu/Terraform/Terragrunt version manager.
-* [atmos](https://github.com/cloudposse/atmos) ⭐ 1,439 | 🐛 287 | 🌐 Go | 📅 2027-01-01 - A universal tool that converts deep merged YAML to module inputs.
+* [atmos](https://github.com/cloudposse/atmos) ⭐ 1,439 | 🐛 287 | 🌐 Go | 📅 2027-01-02 - A universal tool that converts deep merged YAML to module inputs.
 * [cf-terraforming](https://github.com/cloudflare/cf-terraforming) ⭐ 1,436 | 🐛 9 | 🌐 Go | 📅 2026-12-30 - A command line utility to facilitate terraforming your existing Cloudflare resources.
 * [tftui](https://github.com/idoavrah/terraform-tui) ⭐ 1,300 | 🐛 14 | 🌐 Python | 📅 2026-11-01 - A textual user interface for Terraform state.
 * [tfmigrate](https://github.com/minamijoyo/tfmigrate) ⭐ 1,285 | 🐛 24 | 🌐 Go | 📅 2026-10-26 - A Terraform state migration tool for GitOps.
@@ -425,33 +425,33 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [yj](https://github.com/sclevine/yj) ⭐ 1,059 | 🐛 28 | 🌐 Go | 📅 2026-05-15 - CLI - Convert between YAML, TOML, JSON, and HCL. Preserves map order.
 * [tfk8s](https://github.com/jrhouston/tfk8s) ⭐ 1,057 | 🐛 26 | 🌐 Go | 📅 2027-01-01 - A tool for converting Kubernetes YAML manifests to Terraform HCL
 * [regula](https://github.com/fugue/regula) ⚠️ Archived - Evaluates Terraform infrastructure-as-code for potential AWS, Azure, and Google Cloud security misconfigurations and compliance violations prior to deployment.
-* [pike](https://github.com/jamesWoolfenden/pike) ⭐ 941 | 🐛 7 | 🌐 HCL | 📅 2026-12-25 - Pike calculates the permissions or IAM policy required to build your Terraform.
+* [pike](https://github.com/jamesWoolfenden/pike) ⭐ 941 | 🐛 7 | 🌐 HCL | 📅 2027-01-01 - Pike calculates the permissions or IAM policy required to build your Terraform.
 * [yor](https://github.com/bridgecrewio/yor) ⭐ 930 | 🐛 8 | 🌐 Go | 📅 2026-12-28 - Automatically tag and trace infrastructure as code frameworks (Terraform, Cloudformation, and Serverless).
 * [tfautomv](https://github.com/busser/tfautomv) ⭐ 899 | 🐛 20 | 🌐 Go | 📅 2026-12-31 - Generate Terraform `moved` blocks automatically for painless refactoring
 * [serverless.tf - Doing serverless with Terraform](https://serverless.tf/) - serverless.tf is an opinionated open-source framework for developing, building, deploying, and securing serverless applications and infrastructures on AWS using Terraform. [Read more](https://github.com/antonbabenko/serverless.tf) ⭐ 871 | 🐛 1 | 📅 2025-03-19.
 * [AirIAM](https://github.com/bridgecrewio/AirIAM) ⭐ 823 | 🐛 35 | 🌐 Python | 📅 2025-03-18 - AirIAM is a tool for AWS IAM to least privilege Terraform execution framework.
-* [iam-policy-json-to-terraform](https://github.com/flosell/iam-policy-json-to-terraform) ⭐ 815 | 🐛 28 | 🌐 JavaScript | 📅 2026-11-14 - Small tool to convert an IAM Policy in JSON format into a Terraform aws\_iam\_policy\_document
+* [iam-policy-json-to-terraform](https://github.com/flosell/iam-policy-json-to-terraform) ⭐ 815 | 🐛 16 | 🌐 JavaScript | 📅 2027-01-02 - Small tool to convert an IAM Policy in JSON format into a Terraform aws\_iam\_policy\_document
 * [tads-boilerplate](https://github.com/Thomvaill/tads-boilerplate) ⚠️ Archived - The power of Ansible and Terraform + the simplicity of Docker Swarm = Infrastructure as Code and DevOps best practices. :skull:
-* [aws2tf](https://github.com/aws-samples/aws2tf) ⭐ 774 | 🐛 1 | 🌐 Python | 📅 2027-01-01 - automates the importing of existing AWS resources into Terraform and outputs the Terraform HCL code.
+* [aws2tf](https://github.com/aws-samples/aws2tf) ⭐ 774 | 🐛 1 | 🌐 Python | 📅 2027-01-02 - automates the importing of existing AWS resources into Terraform and outputs the Terraform HCL code.
 * [tf-summarize](https://github.com/dineshba/tf-summarize) ⭐ 748 | 🐛 31 | 🌐 Go | 📅 2026-03-20 - A command-line utility to print the summary of the terraform plan
 * [pug](https://github.com/leg100/pug) ⭐ 706 | 🐛 20 | 🌐 Go | 📅 2026-01-02 - The terminal user interface for terraform power users.
 * [Terraform-Visual](https://github.com/hieven/terraform-visual) ⭐ 679 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-16 - A simple but powerful tool to visualize Terraform plan.
 * [tfupdate](https://github.com/minamijoyo/tfupdate) ⭐ 660 | 🐛 20 | 🌐 Go | 📅 2026-12-30 - Update version constraints in your Terraform configurations.
-* [tfcmt](https://github.com/suzuki-shunsuke/tfcmt) ⭐ 563 | 🐛 40 | 🌐 Go | 📅 2026-12-31 - CLI to notify the result of plan and apply as Pull Request comment.
+* [tfcmt](https://github.com/suzuki-shunsuke/tfcmt) ⭐ 563 | 🐛 40 | 🌐 Go | 📅 2027-01-02 - CLI to notify the result of plan and apply as Pull Request comment.
 * [hcledit (minamijoyo)](https://github.com/minamijoyo/hcledit) ⭐ 562 | 🐛 22 | 🌐 Go | 📅 2026-10-26 - A command line editor for HCL.
 * [json2hcl](https://github.com/kvz/json2hcl) ⚠️ Archived - Convert JSON to HCL and vice versa. :ghost: :skull:
 * [hcl2json](https://github.com/tmccombs/hcl2json) ⭐ 480 | 🐛 10 | 🌐 Go | 📅 2026-12-22 - Convert hcl2 to json.
 * [threatcl](https://github.com/threatcl/threatcl) ⭐ 470 | 🐛 16 | 🌐 Go | 📅 2026-12-29 - Documenting your Threat Models with HCL
 * [terraform.py](https://github.com/mantl/terraform.py) ⚠️ Archived - Ansible dynamic inventory script for parsing Terraform state files. :skull:
 * [astro](https://github.com/uber/astro/) ⭐ 436 | 🐛 23 | 🌐 Go | 📅 2023-03-19 - Astro is a tool for managing multiple Terraform executions as a single command. :ghost:
-* [Loom](https://github.com/ClickHouse/loom) ⭐ 416 | 🐛 475 | 🌐 Python | 📅 2027-01-01 - Self-hosted memory and code index for coding agents. Resolves Terraform and Terragrunt references and local module sources, among other languages.
-* [tfaction](https://github.com/suzuki-shunsuke/tfaction) ⭐ 415 | 🐛 58 | 🌐 TypeScript | 📅 2027-01-01 - GitHub Actions collection for Opinionated Terraform Workflow
-* [modulestf](https://github.com/modulestf/modulestf) ⭐ 396 | 🐛 4 | 🌐 Shell | 📅 2027-01-01 - Agent skills for Claude Code and Codex that review, fix and maintain reusable Terraform modules by the rules of terraform-aws-modules. Rules: [modules.tf/rules](https://modules.tf/rules/).
+* [Loom](https://github.com/ClickHouse/loom) ⭐ 416 | 🐛 520 | 🌐 Python | 📅 2027-01-02 - Self-hosted memory and code index for coding agents. Resolves Terraform and Terragrunt references and local module sources, among other languages.
+* [tfaction](https://github.com/suzuki-shunsuke/tfaction) ⭐ 415 | 🐛 58 | 🌐 TypeScript | 📅 2027-01-02 - GitHub Actions collection for Opinionated Terraform Workflow
+* [modulestf](https://github.com/modulestf/modulestf) ⭐ 396 | 🐛 4 | 🌐 Shell | 📅 2027-01-02 - Agent skills for Claude Code and Codex that review, fix and maintain reusable Terraform modules by the rules of terraform-aws-modules. Rules: [modules.tf/rules](https://modules.tf/rules/).
 * [terraform-graph-beautifier](https://github.com/pcasteran/terraform-graph-beautifier) ⭐ 387 | 🐛 10 | 🌐 Go | 📅 2024-04-29 - Command line tool allowing to convert the barely usable output of the terraform graph command to something more meaningful and explanatory.
 * [Shisho](https://github.com/flatt-security/shisho) ⚠️ Archived - Lightweight static analyzer for Terraform. :skull:
-* [terraform-operator](https://github.com/GalleyBytes/terraform-operator) ⭐ 378 | 🐛 25 | 🌐 Go | 📅 2025-12-09 - A Kubernetes CRD to handle Terraform operations.
+* [terraform-operator](https://github.com/GalleyBytes/terraform-operator) ⭐ 379 | 🐛 25 | 🌐 Go | 📅 2025-12-09 - A Kubernetes CRD to handle Terraform operations.
 * [terrahelp](https://github.com/opencredo/terrahelp) ⭐ 375 | 🐛 8 | 🌐 Go | 📅 2023-03-24 - Command line utility aimed at providing supplementary functionality which can sometimes prove useful when working with Terraform.
-* [tfmcp](https://github.com/nwiizo/tfmcp) ⭐ 371 | 🐛 12 | 🌐 Rust | 📅 2026-12-31 - A CLI tool that helps you interact with Terraform via the Model Context Protocol (MCP), allowing AI assistants like Claude to manage and operate Terraform environments.
+* [tfmcp](https://github.com/nwiizo/tfmcp) ⭐ 372 | 🐛 12 | 🌐 Rust | 📅 2026-12-31 - A CLI tool that helps you interact with Terraform via the Model Context Protocol (MCP), allowing AI assistants like Claude to manage and operate Terraform environments.
 * [scenery](https://github.com/dmlittle/scenery) ⚠️ Archived - Another Terraform plan output prettifier. :ghost: :skull:
 * [terracost](https://github.com/cycloidio/terracost) ⭐ 360 | 🐛 21 | 🌐 Go | 📅 2026-05-07 - Cloud cost estimation for Terraform in your CLI.
 * [terraform-iam-policy-validator](https://github.com/awslabs/terraform-iam-policy-validator) ⭐ 358 | 🐛 14 | 🌐 Python | 📅 2026-10-29 - CLI validates AWS IAM Policies in a Terraform template against AWS IAM best practices.
@@ -461,8 +461,8 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [fogg](https://github.com/chanzuckerberg/fogg) ⭐ 305 | 🐛 2 | 🌐 Go | 📅 2026-12-28 - A tool for eliminating toil in managing terraform repositories.
 * [tfscaffold](https://github.com/tfutils/tfscaffold) ⭐ 280 | 🐛 8 | 🌐 HCL | 📅 2026-10-19 - Framework for controlling multi-environment multi-component terraform-managed AWS infrastructure.
 * [tftarget](https://github.com/future-architect/tftarget) ⭐ 275 | 🐛 13 | 🌐 Go | 📅 2024-12-24 - CLI Tool to do `terraform xxx -target={...}` interactively.
-* [asdf](https://github.com/asdf-community/asdf-hashicorp) ⭐ 266 | 🐛 16 | 🌐 Shell | 📅 2026-06-19 - HashiCorp plugin for the [asdf](https://github.com/asdf-vm/asdf) ⭐ 25,800 | 🐛 180 | 🌐 Go | 📅 2027-01-01 version manager
-* [Cynative](https://github.com/cynative/cynative) ⭐ 244 | 🐛 36 | 🌐 Go | 📅 2027-01-01 - Open-source security agent framework for reviewing Terraform configurations and investigating live infrastructure through read-only cloud APIs.
+* [asdf](https://github.com/asdf-community/asdf-hashicorp) ⭐ 266 | 🐛 16 | 🌐 Shell | 📅 2026-06-19 - HashiCorp plugin for the [asdf](https://github.com/asdf-vm/asdf) ⭐ 25,808 | 🐛 181 | 🌐 Go | 📅 2027-01-01 version manager
+* [Cynative](https://github.com/cynative/cynative) ⭐ 244 | 🐛 37 | 🌐 Go | 📅 2027-01-01 - Open-source security agent framework for reviewing Terraform configurations and investigating live infrastructure through read-only cloud APIs.
 * [tfsort](https://github.com/AlexNabokikh/tfsort) ⭐ 240 | 🐛 8 | 🌐 Go | 📅 2027-01-01 - CLI utility to sort Terraform variables and outputs.
 * [tofuenv](https://github.com/tofuutils/tofuenv) ⭐ 240 | 🐛 21 | 🌐 Shell | 📅 2026-02-10 - OpenTofu version manager inspired by tfenv
 * [validIaC](https://github.com/gofireflyio/validiac) ⭐ 236 | 🐛 14 | 🌐 TypeScript | 📅 2025-05-08 - ValidIaC combines the best open-source tools to help ensure Terraform best practices, hygiene & security.
@@ -490,10 +490,10 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [pretf](https://github.com/raymondbutcher/pretf) ⭐ 105 | 🐛 19 | 🌐 Python | 📅 2022-08-11 - drop-in Terraform wrapper that generates Terraform configuration with Python. See [pretf documentation](https://pretf.readthedocs.io/en/latest/) :skull:
 * [tfedit](https://github.com/minamijoyo/tfedit) ⭐ 100 | 🐛 3 | 🌐 Go | 📅 2026-05-06 - A refactoring tool for Terraform.
 * [hclgrep](https://github.com/magodo/hclgrep) ⭐ 95 | 🐛 1 | 🌐 Go | 📅 2024-03-07 - Syntax based grep for HCL(v2).
-* [oxid](https://github.com/ops0-ai/oxid) ⭐ 90 | 🐛 31 | 🌐 Rust | 📅 2027-01-01 - Pre-1.0 open-source engine written in Rust that runs Terraform and OpenTofu configurations with the same providers, without the terraform binary. State is kept in SQLite or PostgreSQL with a lock per resource, and state and run history can be queried with read-only SQL.
+* [oxid](https://github.com/ops0-ai/oxid) ⭐ 90 | 🐛 33 | 🌐 Rust | 📅 2027-01-02 - Pre-1.0 open-source engine written in Rust that runs Terraform and OpenTofu configurations with the same providers, without the terraform binary. State is kept in SQLite or PostgreSQL with a lock per resource, and state and run history can be queried with read-only SQL.
 * [tfprovidercheck](https://github.com/suzuki-shunsuke/tfprovidercheck) ⭐ 90 | 🐛 3 | 🌐 Go | 📅 2026-12-31 - CLI to prevent malicious Terraform Providers from being executed
 * [tfgen](https://github.com/0xDones/tfgen) ⭐ 89 | 🐛 8 | 🌐 Go | 📅 2025-11-11 - Terraform code generator for consistent codebase and DRY.
-* [drifthound](https://github.com/drifthoundhq/drifthound) ⭐ 85 | 🐛 5 | 🌐 Ruby | 📅 2026-12-28 - Continuous infrastructure drift detection with historical tracking and notifications.
+* [drifthound](https://github.com/drifthoundhq/drifthound) ⭐ 85 | 🐛 6 | 🌐 Ruby | 📅 2026-12-28 - Continuous infrastructure drift detection with historical tracking and notifications.
 * [tpm](https://github.com/Madh93/tpm) ⭐ 84 | 🐛 4 | 🌐 Go | 📅 2026-12-31 - A package manager for Terraform providers.
 * [platform-skills](https://github.com/nitinjain999/platform-skills) ⭐ 78 | 🐛 3 | 🌐 Shell | 📅 2026-12-28 - AI-assisted field handbook for Terraform: IAM least privilege review, blast radius analysis, state impact, provider constraints, and rollback planning. Works as a Claude, Codex, Cursor, and Copilot plugin.
 * [terrastate](https://github.com/rohinivsenthil/terrastate) ⭐ 77 | 🐛 3 | 🌐 TypeScript | 📅 2021-12-08 - Visual Studio Code extension to monitor/deploy/destroy Terraform resources in your workspace
@@ -510,7 +510,7 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [hcledit (mercari)](https://github.com/mercari/hcledit) ⭐ 62 | 🐛 13 | 🌐 Go | 📅 2024-09-04 - Go package to edit HCL configuration
 * [pytest-terraform](https://github.com/cloud-custodian/pytest-terraform) ⭐ 58 | 🐛 6 | 🌐 Python | 📅 2026-04-08 - pytest terraform plugin with fixtures and offline replay support.
 * [para](https://github.com/paraterraform/para) ⭐ 57 | 🐛 0 | 🌐 Go | 📅 2019-09-09 - The missing 3rd-party plugin manager and a "Swiss army knife" for Terraform/Terragrunt - just 1 tool to facilitate all workflows. :skull:
-* [Terradart](https://github.com/nozomi-koborinai/terradart) ⭐ 56 | 🐛 2 | 🌐 Dart | 📅 2026-12-28 - Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
+* [Terradart](https://github.com/nozomi-koborinai/terradart) ⭐ 56 | 🐛 1 | 🌐 Dart | 📅 2027-01-02 - Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
 * [renovate-config](https://github.com/SpotOnInc/renovate-config) ⭐ 55 | 🐛 4 | 📅 2026-12-01 - Sharable Config Presets for Renovatebot, especially useful for DevOps folks.
 * [tfimport](https://github.com/coolapso/tfimport) ⭐ 50 | 🐛 0 | 🌐 Go | 📅 2026-12-16 - CLI tool to automate importing existing infrastructure innto tfstate.
 * [terramagic](https://github.com/miltlima/terramagic) ⭐ 48 | 🐛 0 | 🌐 Python | 📅 2026-03-10 - Wizard tool for create folders and terraform files automated, written in Python !
@@ -535,11 +535,11 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [tfvault](https://github.com/tedilabs/tfvault) ⭐ 16 | 🐛 4 | 🌐 Go | 📅 2026-12-15 - Universal Terraform credentials helper with pluggable secret backends (OS keyring, pass/gopass, environment variables) and per-profile account isolation.
 * [repro-lambda](https://github.com/antonbabenko/repro-lambda) ⭐ 15 | 🐛 2 | 🌐 Python | 📅 2026-11-10 - Builds byte-identical AWS Lambda packages on macOS and Linux, uploads them to S3 by content hash, and passes them to terraform-aws-lambda as `s3_existing_package`, so `terraform plan` builds nothing.
 * [terraform-provisioner](https://github.com/shuaibiyy/terraform-provisioner) ⭐ 12 | 🐛 0 | 🌐 Go | 📅 2017-08-06 - Tool for managing multiple provisions of the same Terraform scripts.
-* [applygate](https://github.com/Flurit/applygate) ⭐ 9 | 🐛 6 | 🌐 Go | 📅 2027-01-01 - Hook for AI coding agents (Claude Code, Codex) that blocks or asks before Terraform and cloud commands run, and a plan check that judges saved plans in CI for destroyed databases, lost protection and IAM wildcards. Also available as a [GitHub Action](https://github.com/Flurit/applygate/blob/main/docs/ci.md) ⭐ 9 | 🐛 6 | 🌐 Go | 📅 2027-01-01. Pre-1.0, and not a sandbox.
+* [applygate](https://github.com/Flurit/applygate) ⭐ 9 | 🐛 5 | 🌐 Go | 📅 2027-01-02 - Hook for AI coding agents (Claude Code, Codex) that blocks or asks before Terraform and cloud commands run, and a plan check that judges saved plans in CI for destroyed databases, lost protection and IAM wildcards. Also available as a [GitHub Action](https://github.com/Flurit/applygate/blob/main/docs/ci.md) ⭐ 9 | 🐛 5 | 🌐 Go | 📅 2027-01-02. Pre-1.0, and not a sandbox.
 * [hq](https://github.com/miller-time/hq) ⭐ 9 | 🐛 2 | 🌐 Rust | 📅 2025-03-23 - command-line HCL processor
-* [hcldump](https://github.com/magodo/hcldump) ⭐ 8 | 🐛 1 | 🌐 Go | 📅 2021-12-27 - Dump the HCL (v2) abstract syntax tree.
-* [terraformer](https://github.com/chenrui333/terraformer) ⭐ 8 | 🐛 3 | 🌐 Go | 📅 2027-01-01 - CLI tool to generate terraform files from existing infrastructure. Infrastructure to Code. Supported many providers.
-* [terragrunt-atlantis-config](https://github.com/dbccompany/terragrunt-atlantis-config) ⭐ 8 | 🐛 4 | 🌐 Go | 📅 2027-01-01 - Generate Atlantis config for Terragrunt projects.
+* [hcldump](https://github.com/magodo/hcldump) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2027-01-02 - Dump the HCL (v2) abstract syntax tree.
+* [terraformer](https://github.com/chenrui333/terraformer) ⭐ 8 | 🐛 3 | 🌐 Go | 📅 2027-01-02 - CLI tool to generate terraform files from existing infrastructure. Infrastructure to Code. Supported many providers.
+* [terragrunt-atlantis-config](https://github.com/dbccompany/terragrunt-atlantis-config) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2027-01-02 - Generate Atlantis config for Terragrunt projects.
 * [tf-init-booster](https://github.com/hayorov/terraform-init-booster) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2023-10-10 - A Pre-terraform routine that speedups terraform modules download for bulky blueprints.
 * [tfwrapper](https://github.com/manheim/tfwrapper) ⚠️ Archived - Rubygem providing rake tasks for running Hashicorp Terraform sanely. :skull:
 * [terraform-ui](https://github.com/lmarqs/terraform-ui) ⭐ 6 | 🐛 3 | 🌐 Go | 📅 2026-12-30 - Terminal UI for reviewing Terraform and OpenTofu plans as a tree, with risk levels and targeted apply.
@@ -549,18 +549,18 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [ctfkit](https://github.com/compliancetf/ctfkit) ⭐ 4 | 🐛 2 | 🌐 Go | 📅 2026-12-29 - Offline analyzer for Terraform and OpenTofu configuration, plans and module manifests. Writes SARIF findings. Needs no cloud credentials. Also available as a [GitHub Action](https://github.com/compliancetf/ctfkit-action) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-11-13.
 * [terraform-rake-tasks](https://github.com/gina-alaska/terraform-rake-tasks) ⭐ 4 | 🐛 0 | 🌐 Ruby | 📅 2017-08-18 - Shared Rake tasks for managing terraform plans.
 * [zephy](https://github.com/henrybravo/zephy) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-10-15 - Compare Azure resources deployed in a subscription against resources managed by Terraform Enterprise (HCP & Selfhosted) workspaces *when your cloud's resource tagging strategy is insufficient*.
-* [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/terraform) ⭐ 3 | 🐛 2 | 🌐 Shell | 📅 2027-01-01 - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/terraform) ⭐ 2 | 🐛 2 | 🌐 Shell | 📅 2027-01-01.
+* [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/terraform) ⭐ 3 | 🐛 1 | 🌐 Shell | 📅 2027-01-01 - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/terraform) ⭐ 2 | 🐛 3 | 🌐 Shell | 📅 2027-01-02.
 * [terraform-ai-skills](https://github.com/anmolnagpal/terraform-ai-skills) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-25 - AI-powered skill for GitHub Copilot, Claude, and ChatGPT that automates bulk Terraform module management — provider upgrades, workflow standardization, and releases across 10–200+ repositories on AWS, GCP, Azure, and DigitalOcean.
 * [tfmodcache](https://github.com/Rezarys/tfmodcache) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-09-14 - Local, shared module cache for Terraform and OpenTofu; `terraform init` stops re-downloading modules it already has. I am the author.
 * [dxw/terrafile](https://github.com/dxw/terrafile) ⭐ 2 | 🐛 5 | 🌐 Ruby | 📅 2026-12-28 - Systematically manage external modules from Github for use in Terraform (written in Ruby).
 * [provlift](https://github.com/provlift/provlift) ⭐ 2 | 🐛 33 | 🌐 Go | 📅 2026-12-29 - Upgrade provider version constraints across every module in a repository, respecting ceilings declared by shared modules, and regenerate lock files for each target platform. Supports OpenTofu.
-* [terradozer](https://github.com/chenrui333/terradozer) ⭐ 2 | 🐛 12 | 🌐 Go | 📅 2027-01-01 - Terraform destroy without configuration files.
+* [terradozer](https://github.com/chenrui333/terradozer) ⭐ 2 | 🐛 11 | 🌐 Go | 📅 2027-01-02 - Terraform destroy without configuration files.
 * [Shieldly](https://github.com/shieldly-io/cli) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-18 - AI-powered security analysis for Terraform-generated IAM policies and CloudFormation, explaining why a permission is risky and how to fix it. Free tier, CLI and GitHub Action.
 * [Compass](https://github.com/beamreach-ai/compass) ⭐ 0 | 🐛 35 | 🌐 Python | 📅 2026-12-23 - Maps an AWS account to the Terraform state and module that manages each resource, and opens pull requests with generated configuration and import blocks for unmanaged or drifted resources. [Install guide](https://beamreach.ai/compass/install.html).
 * [Hozo](https://github.com/unz47/hozo) ⭐ 0 | 🐛 0 | 🌐 Rust | 📅 2027-01-01 - Browser-based AWS diagram editor that writes Terraform (awscc and aws providers), CloudFormation and CDK from the diagram. Generated code is checked with `terraform validate` in CI.
 * [Infraglass](https://github.com/ityashag/infraglass) ⭐ 0 | 🐛 3 | 🌐 Go | 📅 2026-12-27 - Reads a Terraform plan and ranks the changes to review: stateful resources replaced or deleted, failed checks, drift, broad IAM statements and the blast radius of each change. Local, read-only, with a CI gate and GitHub Action.
 * [Ironlined AWS egress analyzer](https://github.com/Ironlined/aws-readiness-tools/blob/main/guides/egress-plan.md) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-25 - Checks Terraform plan JSON locally for broad outbound rules, gateway endpoints and potential NAT processing savings.
-* [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-22 - Scans Terraform, CDK, and CloudFormation for AWS RDS PostgreSQL 11 to 14 instances and estimates their Extended Support surcharges.
+* [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - Scans Terraform, CDK, and CloudFormation for AWS RDS PostgreSQL 11 to 14 instances and estimates their Extended Support surcharges.
 * [SyncVey](https://github.com/MR-TABATA/SyncVey) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Self-hosted AWS asset ledger with attribute-level drift detection between tfstate and live AWS state, scheduled scans, and middleware EOL alerts.
 * [TerraDrift](https://github.com/niravraychura/terradrift) ⭐ 0 | 🐛 3 | 🌐 Go | 📅 2026-12-08 - Self-hosted Terraform/OpenTofu drift CLI for CI and cron (plan-based; not unmanaged-resource inventory).
 * [AzureNamer](https://azurenamingconventions.com/) - Generates CAF compliant names for 200+ Azure resource types and exports them as Terraform locals, with live length and character validation.
@@ -588,7 +588,7 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 * [terraform-plan](https://github.com/cds-snc/terraform-plan) ⭐ 64 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-17 - GitHub Action to run Terraform plan and add a comment with the changes.
 * [neptune](https://github.com/devopsfactory-io/neptune) ⭐ 6 | 🐛 32 | 🌐 Go | 📅 2026-10-27 - Runs Terraform and OpenTofu plan and apply on pull requests in GitHub Actions, with stack locks in GCS or S3.
 * [terraform-risk-assessor](https://github.com/Liam-Johnston/terraform-risk-assessor) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-27 - GitHub Action that analyses Terraform plan changes with AI and comments a risk assessment on pull requests.
-* [opentofu-updater-action](https://github.com/drumandbytes/opentofu-updater-action) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-12-26 - GitHub Action that keeps OpenTofu/Terraform providers, modules, Helm charts and container images up to date by opening pull requests.
+* [opentofu-updater-action](https://github.com/drumandbytes/opentofu-updater-action) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2027-01-02 - GitHub Action that keeps OpenTofu/Terraform providers, modules, Helm charts and container images up to date by opening pull requests.
 * [terragrunt-plan-summary](https://github.com/leohori/terragrunt-plan-summary) ⭐ 1 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-25 - GitHub Action that summarizes a `terragrunt run --all plan` in one pull request comment from the JSON plans: per-unit changes, the reason for each replacement or destroy, security-sensitive AWS changes, protected resources and units whose plan failed. Also on the [GitHub Marketplace](https://github.com/marketplace/actions/terragrunt-plan-summary).
 
 ### VS Code Extensions
@@ -600,13 +600,13 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 
 ## Libraries
 
-* [pyhcl](https://github.com/virtuald/pyhcl) ⭐ 340 | 🐛 13 | 🌐 Python | 📅 2026-01-20 - HCL parser in Python
+* [pyhcl](https://github.com/virtuald/pyhcl) ⭐ 340 | 🐛 14 | 🌐 Python | 📅 2026-01-20 - HCL parser in Python
 * [python-hcl2](https://github.com/amplify-education/python-hcl2/) ⭐ 320 | 🐛 16 | 🌐 Python | 📅 2026-12-30 - HCL2 parser in Python
-* [hcl-rs](https://github.com/martinohmann/hcl-rs) ⭐ 192 | 🐛 15 | 🌐 Rust | 📅 2027-01-01 - HCL parsing and encoding libraries for rust with serde support
+* [hcl-rs](https://github.com/martinohmann/hcl-rs) ⭐ 192 | 🐛 15 | 🌐 Rust | 📅 2027-01-02 - HCL parsing and encoding libraries for rust with serde support
 * [tree-sitter-hcl](https://github.com/tree-sitter-grammars/tree-sitter-hcl) ⭐ 146 | 🐛 10 | 🌐 HCL | 📅 2026-12-30 - HCL grammar for tree-sitter
 * [hcl4j](https://github.com/wondrify/hcl4j) ⭐ 75 | 🐛 12 | 🌐 Java | 📅 2025-08-28 - HCL parser in Java
 * [rhcl](https://github.com/winebarrel/rhcl) ⚠️ Archived - Pure Ruby HCL parser :skull:
-* [nu\_plugin\_hcl](https://github.com/Yethal/nu_plugin_hcl) ⭐ 13 | 🐛 0 | 🌐 Rust | 📅 2026-12-22 - HCL parser plugin for [Nushell](https://github.com/nushell/nushell) ⭐ 41,520 | 🐛 503 | 🌐 Rust | 📅 2027-01-01
+* [nu\_plugin\_hcl](https://github.com/Yethal/nu_plugin_hcl) ⭐ 13 | 🐛 0 | 🌐 Rust | 📅 2026-12-22 - HCL parser plugin for [Nushell](https://github.com/nushell/nushell) ⭐ 41,527 | 🐛 498 | 🌐 Rust | 📅 2027-01-02
 
 ## Boilerplates
 
@@ -618,14 +618,14 @@ For more Community Modules not listed here please see the [Terraform Module Regi
 ## Self-hosted Terraform Platforms
 
 * [OpenTaco](https://github.com/diggerhq/digger) ⭐ 5,130 | 🐛 523 | 🌐 Go | 📅 2026-12-10 (formerly Digger) - Open Source Alternative to Terraform Cloud - Run Terraform plan & apply jobs in your CI.
-* [Stategraph Orchestration](https://stategraph.com/product/orchestration) (formerly Terrateam) - Plans, approves and applies Terraform and OpenTofu changes from pull requests, on your own GitHub Actions or GitLab CI runners. [Open source](https://github.com/stategraph/stategraph) ⭐ 1,352 | 🐛 107 | 🌐 OCaml | 📅 2026-12-30.
+* [Stategraph Orchestration](https://stategraph.com/product/orchestration) (formerly Terrateam) - Plans, approves and applies Terraform and OpenTofu changes from pull requests, on your own GitHub Actions or GitLab CI runners. [Open source](https://github.com/stategraph/stategraph) ⭐ 1,353 | 🐛 107 | 🌐 OCaml | 📅 2026-12-30.
 * [Burrito](https://github.com/padok-team/burrito) ⭐ 778 | 🐛 98 | 🌐 Go | 📅 2027-01-01 - TACoS Kubernetes Operator - "ArgoCD for Terraform"
 * [OTF](https://github.com/leg100/otf) ⭐ 726 | 🐛 37 | 🌐 Go | 📅 2026-07-16 - Open Terraforming Framework, an open source alternative to Terraform Enterprise with full Terraform CLI integration.
 * [Lynx](https://github.com/clivern/lynx) ⭐ 367 | 🐛 19 | 🌐 Elixir | 📅 2026-12-31 - Fast, Secure and Reliable Terraform Backend. It has a user-friendly dashboard, project and environment management, state versioning, locking and snapshots support.
 * [Stack Lifecycle Deployment](https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment) ⭐ 259 | 🐛 15 | 🌐 Python | 📅 2026-12-23 - Open source, self-hosted portal to plan, approve, deploy, detect drift and destroy Terraform, OpenTofu, Pulumi, CloudFormation, CDK, Ansible, Helm and Kustomize stacks, with workflows, schedules, cost estimates and an MCP server.
 * [cloud-concierge](https://github.com/dragondrop-cloud/cloud-concierge) ⭐ 248 | 🐛 41 | 🌐 Go | 📅 2025-10-19 - Open Source, codify unmanaged resources as Terraform, detect drift, and cloud cost and security analysis, delivered as a Pull Request.
-* [Snap CD](https://github.com/schrieksoft/snapcd) ⭐ 195 | 🐛 10 | 🌐 C# | 📅 2026-12-07 - Fully-featured continuous deployment platform that facilitates modular deployments with isolated runners, dependency-aware automation, and fine-grained access control.
-* [Stackorder](https://github.com/stackorder/stackorder) ⭐ 2 | 🐛 45 | 🌐 Go | 📅 2026-12-28 - Open-source Terraform and OpenTofu orchestrator on GitHub Actions that plans affected stacks on pull requests and applies them in dependency waves without storing state or cloud credentials on the server.
+* [Snap CD](https://github.com/schrieksoft/snapcd) ⭐ 194 | 🐛 10 | 🌐 C# | 📅 2026-12-07 - Fully-featured continuous deployment platform that facilitates modular deployments with isolated runners, dependency-aware automation, and fine-grained access control.
+* [Stackorder](https://github.com/stackorder/stackorder) ⭐ 2 | 🐛 46 | 🌐 Go | 📅 2026-12-28 - Open-source Terraform and OpenTofu orchestrator on GitHub Actions that plans affected stacks on pull requests and applies them in dependency waves without storing state or cloud credentials on the server.
 * [Terrakube](https://docs.terrakube.io) - Open Source alternative to Terraform Enterprise with private registry, remote state, custom flows, scheduled workspaces, and visual states.
 * [Nojam](https://nojam.io) - Self-hosted orchestrator that plans and applies Terraform and OpenTofu changes to HashiCorp Vault and OpenBao from pull requests. Applies only the approved plan, with a short-lived Vault credential for each job, holds destructive Vault changes for a person, and keeps a hash-chained audit log. Closed source; free Community edition. :heavy\_dollar\_sign:
 
@@ -690,4 +690,4 @@ To the extent possible under law, Shuaib Yunus has waived all copyright and rela
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
